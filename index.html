@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INSTANT TRICK</title><style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+header {
+  background: #121a2e;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #19d99b;
+}
+
+header h1 {
+  color: #19d99b;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px;
+  background: #17213a;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.hero h2 {
+  font-size: 30px;
+}
+
+.hero span {
+  color: #19d99b;
+}
+
+.hero p {
+  color: #b8c3d9;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: #17213a;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #263653;
+}
+
+button {
+  background: #19d99b;
+  color: #071321;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  background: #0b1020;
+  color: white;
+  border: 1px solid #19d99b;
+  border-radius: 7px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #121a2e;
+  color: #aaa;
+}
+</style></head><body><header>
+<h1>⚡ INSTANT TRICK</h1>
+<p>Football Analysis & Virtual Game Education</p>
+</header><nav>
+<a href="#home">Home</a>
+<a href="#virtual">Virtual</a>
+<a href="#football">Football</a>
+</nav><section class="hero" id="home">
+<h2>WELCOME TO <span>INSTANT TRICK</span></h2>
+<p>
+Explore football statistics, match information
+and educational virtual game analysis.
+</p>
+</section><div class="container"><section class="card" id="virtual">
+<h2>⚡ INSTANT VIRTUAL</h2>
+<p>
+Learn how virtual football works and understand
+why its outcomes are random.
+</p>
+<p>Remember: virtual outcomes cannot be reliably predicted.</p>
+</section><section class="card" id="football">
+<h2>⚽ FOOTBALL MATCH ANALYSIS</h2><p>Select a match to explore.</p><select id="match">
+<option value="">Select a match</option>
+<option value="Real Madrid vs Barcelona">Real Madrid vs Barcelona</option>
+<option value="Manchester City vs Arsenal">Manchester City vs Arsenal</option>
+<option value="Liverpool vs Chelsea">Liverpool vs Chelsea</option>
+<option value="PSG vs Marseille">PSG vs Marseille</option>
+</select><button onclick="analyse()">Analyse Match</button>
+
+<div id="result"></div></section><section class="card">
+<h2>📊 OUR FEATURES</h2>
+<p>✓ Football match selection</p>
+<p>✓ Match analysis</p>
+<p>✓ Football statistics</p>
+<p>✓ Virtual game education</p>
+</section></div><footer>
+<p>© 2026 INSTANT TRICK</p>
+<p>Football Analysis Platform</p>
+</footer><script>
+function analyse() {
+  let match = document.getElementById("match").value;
+  let result = document.getElementById("result");
+
+  if (!match) {
+    result.innerHTML = "<p>Please select a match first.</p>";
+    return;
+  }
+
+  result.innerHTML =
+    "<h3>" + match + "</h3>" +
+    "<p>Match selected successfully!</p>" +
+    "<p>Statistical analysis will be available when verified match data is connected.</p>";
+}
+</script></body>
+</html>
